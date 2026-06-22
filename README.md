@@ -43,10 +43,11 @@ Kết luận: Chức năng đăng xuất hoạt động chính xác, đảm bả
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3da56483-c6af-4bbb-b16a-28f6dd2ac4d1" />
 
 Tổng hợp kết quả <br>
-Test Case	Chức năng	Kết quả mong đợi	Kết quả thực tế	Trạng thái <br>
-TC01	Đăng nhập	Chuyển tới trang sản phẩm	Thành công	PASS <br>
-TC02	Thêm vào giỏ hàng	Hiển thị số lượng sản phẩm trong giỏ	Thành công	PASS <br>
-TC03	Đăng xuất	Quay về màn hình đăng nhập	Thành công	PASS <br>
+| Test Case | Chức năng | Kết quả mong đợi | Kết quả thực tế | Trạng thái |
+| :--- | :--- | :--- | :--- | :---: |
+| TC01 | Đăng nhập | Chuyển tới trang sản phẩm | Thành công | PASS |
+| TC02 | Thêm vào giỏ hàng | Hiển thị số lượng sản phẩm trong giỏ | Thành công | PASS |
+| TC03 | Đăng xuất | Quay về màn hình đăng nhập | Thành công | PASS |
 Đánh giá chung <br>
 Qua quá trình kiểm thử tự động bằng Selenium WebDriver, cả 3 test case đều thực thi thành công với tỷ lệ đạt 100%. <br>
 Kết quả cho thấy các chức năng cơ bản của website gồm đăng nhập, thêm sản phẩm vào giỏ hàng và đăng xuất hoạt động ổn định, không phát sinh lỗi trong quá trình kiểm thử. <br>
