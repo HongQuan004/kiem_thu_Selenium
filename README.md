@@ -47,7 +47,9 @@ Tổng hợp kết quả <br>
 | :--- | :--- | :--- | :--- | :---: |
 | TC01 | Đăng nhập | Chuyển tới trang sản phẩm | Thành công | PASS |
 | TC02 | Thêm vào giỏ hàng | Hiển thị số lượng sản phẩm trong giỏ | Thành công | PASS |
-| TC03 | Đăng xuất | Quay về màn hình đăng nhập | Thành công | PASS |
+| TC03 | Đăng xuất | Quay về màn hình đăng nhập | Thành công | PASS | <br>
+
+
 Đánh giá chung <br>
 Qua quá trình kiểm thử tự động bằng Selenium WebDriver, cả 3 test case đều thực thi thành công với tỷ lệ đạt 100%. <br>
 Kết quả cho thấy các chức năng cơ bản của website gồm đăng nhập, thêm sản phẩm vào giỏ hàng và đăng xuất hoạt động ổn định, không phát sinh lỗi trong quá trình kiểm thử. <br>
